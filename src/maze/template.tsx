@@ -224,6 +224,9 @@ export function MazeWorkspace({
             : null
         }
         onClose={() => setShowClearDialog(false)}
+        home={() => {
+          window.location.href = "https://festival.utcode.net";
+        }}
       />
     </>
   );

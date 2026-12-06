@@ -14,6 +14,7 @@ export function ClearDialog(props: {
   visible: boolean;
   next: (() => void) | null;
   onClose: () => void;
+  home: () => void;
 }): JSX.Element {
   return (
     <Modal size="3xl" isOpen={props.visible} onClose={props.onClose}>
@@ -34,6 +35,7 @@ export function ClearDialog(props: {
           ) : (
             <Text mb={3}>
               お疲れ様でした！これでこの企画は終わりとなります。
+              学園祭トップページに戻る場合は「戻る」ボタンをおしてください！
               もう一度遊びたい場合、他の迷路も試してみたい場合は、「キャンセル」をおしてください。
               遊んでくださり、ありがとうございました！
             </Text>
@@ -54,13 +56,18 @@ export function ClearDialog(props: {
               </Button>
             </>
           ) : (
-            <Button
-              onClick={props.onClose}
-              colorScheme="white"
-              textColor="black"
-            >
-              キャンセル
-            </Button>
+            <>
+              <Button
+                onClick={props.onClose}
+                colorScheme="white"
+                textColor="black"
+              >
+                キャンセル
+              </Button>
+              <Button onClick={props.home} colorScheme="green">
+                トップページに戻る
+              </Button>
+            </>
           )}
         </ModalFooter>
       </ModalContent>

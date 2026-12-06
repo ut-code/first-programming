@@ -38,6 +38,17 @@ export function GlobalHeader({ Hint, children }: Props) {
           </Box>
           <Spacer />
           <Button
+            px={4}
+            type="button"
+            transition="color 0.2s"
+            colorScheme="green"
+            onClick={() => {
+              window.location.href = "https://festival.utcode.net";
+            }}
+          >
+            学園祭トップページへ
+          </Button>
+          <Button
             colorScheme="blue"
             variant="outline"
             onClick={() => setShowCommonHelp(true)}
