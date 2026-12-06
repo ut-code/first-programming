@@ -54,15 +54,13 @@ export function ClearDialog(props: {
               </Button>
             </>
           ) : (
-            <>
-              <Button
-                onClick={props.onClose}
-                colorScheme="white"
-                textColor="black"
-              >
-                キャンセル
-              </Button>
-            </>
+            <Button
+              onClick={props.onClose}
+              colorScheme="white"
+              textColor="black"
+            >
+              キャンセル
+            </Button>
           )}
         </ModalFooter>
       </ModalContent>
